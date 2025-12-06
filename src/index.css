@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #ffffff;
+  color: #0f172a;
+}
+:root {
+  --primary-color: #2b4a92;
+  --secondary-color: #6c757d;
+  --font-size-large: 2rem;
+}
+
+
+/* Utilities */
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: auto;
+  padding: 0 16px;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.gap-20 {
+  gap: 20px;
+}

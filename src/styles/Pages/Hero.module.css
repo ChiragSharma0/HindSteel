@@ -1,0 +1,95 @@
+.hero {
+    height: 520px;
+    position: relative;
+    background-image: url("https://www.nelsonmullins.com/storage/Nbg4suFgXcUcSpne7cwbN17NIGtLJf2mSYlxnIAK.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Dark overlay */
+.overlay {
+    position: absolute;
+    inset: 0;
+}
+
+.content {
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+/* Text side */
+.textBox {
+    position: relative;
+    top: -30px ;
+    max-width: 700px;
+    color: #fff;
+}
+
+.textBox h1 {
+    font-size: 62px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.textBox p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #000158;
+    margin-bottom: 22px;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+
+    button {
+        border-radius: 5px;
+
+    }
+}
+
+.primaryBtn {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.secondaryBtn {
+    background: white;
+    border: 2px solid white;
+    color: var(--primary-color);
+    padding: 10px 22px;
+    cursor: pointer;
+}
+
+/* Stats card */
+.stats {
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.card {
+    background: white;
+    border-radius: 4px;
+    padding: 14px 20px;
+    min-width: 180px;
+
+    box-shadow: 3px 4px 10px rgba(0, 0, 0, 0.449);
+}
+
+.card h2 {
+    color: #2563eb;
+    font-size: 20px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #555;
+}

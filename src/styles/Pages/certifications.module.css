@@ -1,0 +1,27 @@
+.section {
+  padding: 50px 0;
+  border-top: 1px solid #e5e7eb;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 22px;
+}
+
+.logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.logos img {
+  height: 56px;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.logos img:hover {
+  opacity: 1;
+}
