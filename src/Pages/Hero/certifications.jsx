@@ -1,4 +1,4 @@
-import styles from "../../styles/Pages/Certifications.module.css";
+import styles from "../../styles/Pages/certifications.module.css";
 import { FiCheckCircle, FiAward, FiShield, FiStar } from "react-icons/fi";
 
 const Certifications = () => {
