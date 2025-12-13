@@ -10,6 +10,8 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+
+  padding:  0px 20px;
 }
 
 .topRight {
@@ -32,7 +34,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 16px 0;
+  padding: 16px 20px;
 }
 
 .logo {
@@ -70,4 +72,135 @@
 
 .menu li:hover {
   color: #1d4ed8;
+}
+/* TOP BAR */
+.topBar {
+  background: #0b2d5c;
+  color: #fff;
+  font-size: 14px;
+  padding: 8px 0;
+}
+
+.topBarContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 20px;
+}
+
+.topRight {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.topRight a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* NAVBAR */
+.navbar {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.navbarContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 40px;
+}
+
+.brandText h3 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.brandText span {
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+/* MENU */
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 26px;
+}
+
+.menu li {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.menu li:hover {
+  color: #1d4ed8;
+}
+
+/* ========================= */
+/* ===== ADDITIONS ONLY ==== */
+/* ========================= */
+
+.menuBtn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Medium screens → hide minor items */
+@media (max-width: 1024px) {
+  .minor {
+    display: none;
+  }
+
+  .menuBtn {
+    display: block;
+  }
+}
+
+/* Small screens → collapse all */
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+  }
+
+  
+}
+
+/* Mobile dropdown */
+.mobileMenu {
+  list-style: none;
+  padding: 16px 20px;
+  border-top: 1px solid #e5e7eb;
+  background: #fff;
+}
+
+.mobileMenu li {
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f1f1;
+  font-size: 14px;
+}
+
+
+@media (max-width: 650px) {
+  .menu {
+    display: none;
+  }
+.topBar{
+  display: none;
+}
+  
 }

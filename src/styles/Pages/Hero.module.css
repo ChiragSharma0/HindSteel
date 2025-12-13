@@ -22,7 +22,7 @@
 /* Text side */
 .textBox {
     position: relative;
-    top: -30px ;
+    top: -30px;
     max-width: 700px;
     color: #fff;
 }
@@ -92,4 +92,106 @@
 .card p {
     font-size: 13px;
     color: #555;
+}
+
+
+@media (max-width:1300px) {
+
+    .textBox {
+        top: 0px;
+    }
+
+    .textBox p {
+        color: #f1f1f4;
+    }
+}
+
+
+@media (max-width:900px) {
+    .textBox {
+        max-width: 600px;
+        color: #fff;
+    }
+
+    .textBox h1 {
+        font-size: 54px;
+
+    }
+
+    .textBox p {
+        font-size: 15px;
+
+    }
+}
+
+@media (max-width:850px) {
+    .textBox {
+        max-width: 480px;
+        color: #fff;
+    }
+
+    .textBox h1 {
+        font-size: 44px;
+
+    }
+
+}
+
+
+@media (max-width:700px) {
+    
+.textBox h1 {
+        font-size: 46px;
+
+    }
+    .content {
+        
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+
+    }
+.stats {
+    margin-left: auto;
+    display: flex;
+    flex-direction: row;
+    gap: auto;
+}
+}
+
+
+
+@media (max-width:600px) {
+    
+.textBox h1 {
+        font-size: 46px;
+
+    }
+    .content {
+        
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+
+    }
+.stats {
+    display: none;
+  
+}
+}
+
+@media (max-width:600px) {
+    
+.textBox h1 {
+        font-size: 40px;
+
+    }
+}
+
+@media (max-width:450px) {
+    
+.textBox h1 {
+        font-size: 30px;
+
+    }
 }

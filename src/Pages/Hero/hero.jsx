@@ -14,7 +14,6 @@ const Hero = () => {
             <br />
            Solar & Power Projects
           </h1>
-
           <p>
             Solar mounting structures, BOS materials, transmission poles & galvanizing
             services under one roof.

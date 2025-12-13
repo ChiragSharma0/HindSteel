@@ -19,7 +19,7 @@
   background: #ffffff;
   padding: 26px;
   border-radius: 4px;
-  box-shadow: 0 6px 14px rgba(0,0,0,0.04);
+  box-shadow: 3px 4px 10px rgba(78, 78, 78, 0.334);
 }
 
 .card h3 {
@@ -30,3 +30,19 @@
   font-size: 14px;
   color: #64748b;
 }
+
+
+
+
+@media (max-width:950px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card{
+    max-width: 500px;
+    margin: auto;
+  }
+}
+
+
