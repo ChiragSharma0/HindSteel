@@ -1,14 +1,11 @@
 import styles from "../../styles/common/Footer.module.css";
 
-const Footer = () => {
+const Foter = () => {
+  
   return (
     <footer className={styles.footer}>
-
       <div className="container">
-
         <div className={styles.grid}>
-
-          {/* ABOUT */}
           <div className={styles.col}>
             <h3>Hind Steel Energy</h3>
             <p>
@@ -17,7 +14,6 @@ const Footer = () => {
             </p>
           </div>
 
-          {/* LINKS */}
           <div className={styles.col}>
             <h3>Quick Links</h3>
             <ul>
@@ -29,24 +25,20 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* CONTACT */}
           <div className={styles.col}>
             <h3>Contact</h3>
             <p>Phone: 1-800-588-1810</p>
             <p>Email: info@hindsteel.com</p>
             <p>Location: India</p>
           </div>
-
         </div>
 
         <div className={styles.bottom}>
           © 2025 Hind Steel Energy. All rights reserved.
         </div>
-
       </div>
-
     </footer>
   );
 };
 
-export default Footer;
+export default Foter;

@@ -9,17 +9,18 @@ import Solutions from "./Pages/Hero/solutions";
 import Products from "./Pages/Hero/products";
 import WhyChooseUs from "./Pages/Hero/chooseus";
 import Certifications from "./Pages/Hero/certifications";
+import Foter from './Components/Common/Foter';
 
 export default function App() {
   return (
     <>
       <Header />
-      <Hero /> 
+      <Hero />
       <Solutions />
       <Products />
       <WhyChooseUs />
       <Certifications />
-    {/*  <Footer /> */}
+      <Foter />
     </>
   );
 }

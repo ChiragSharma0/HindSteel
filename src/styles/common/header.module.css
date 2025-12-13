@@ -115,6 +115,9 @@
   display: flex;
   align-items: center;
   gap: 10px;
+  position: relative;
+  left: 0px;
+  width: 20%;
 }
 
 .logo img {
@@ -136,6 +139,7 @@
   list-style: none;
   display: flex;
   gap: 26px;
+  margin: auto;
 }
 
 .menu li {
@@ -204,3 +208,4 @@
 }
   
 }
+

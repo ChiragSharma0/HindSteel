@@ -26,7 +26,7 @@ const Header = () => {
         <div className={`container ${styles.navbarContainer}`}>
           {/* LOGO */}
           <div className={styles.logo}>
-            <img src="/src/assets/logo.jpeg" alt="logo" />
+            <img src="/logo.jpeg" alt="logo" />
             <div className={styles.brandText}>
               <h3>HIND STEEL</h3>
               <span>ENERGY</span>
